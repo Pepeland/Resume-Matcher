@@ -10,23 +10,23 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/animations": "^17.0.0",
-    "@angular/common": "^17.0.0",
-    "@angular/compiler": "^17.0.0",
-    "@angular/core": "^17.0.0",
-    "@angular/forms": "^17.0.0",
-    "@angular/platform-browser": "^17.0.0",
-    "@angular/platform-browser-dynamic": "^17.0.0",
-    "@angular/router": "^17.0.0",
+    "@angular/animations": "^21.2.27",
+    "@angular/common": "^21.2.27",
+    "@angular/compiler": "^21.2.27",
+    "@angular/core": "^21.2.27",
+    "@angular/forms": "^21.2.27",
+    "@angular/platform-browser": "^21.2.27",
+    "@angular/platform-browser-dynamic": "^21.2.27",
+    "@angular/router": "^21.2.27",
     "@vercel/analytics": "^1.1.1",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
-    "zone.js": "~0.14.2"
+    "zone.js": "~0.15.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^17.0.1",
-    "@angular/cli": "^17.0.1",
-    "@angular/compiler-cli": "^17.0.0",
+    "@angular-devkit/build-angular": "^21.2.32",
+    "@angular/cli": "^21.2.32",
+    "@angular/compiler-cli": "^21.2.27",
     "@types/jasmine": "~5.1.0",
     "autoprefixer": "^10.4.16",
     "jasmine-core": "~5.1.0",
@@ -37,13 +37,20 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "postcss": "^8.4.31",
     "tailwindcss": "^3.3.5",
-    "typescript": "~5.2.2"
+    "typescript": "~5.9.3"
   },
   "overrides": {
     "tar": "^8.0.2",
-    "websocket-driver": "^0.8.3"
+    "websocket-driver": "^0.8.3",
+    "@angular-devkit/build-angular": {
+      "http-proxy-middleware": "^3.0.11",
+      "terser": "^5.51.3",
+      "webpack-dev-server": {
+        "http-proxy-middleware": "^2.0.12"
+      }
+    }
   },
   "engines": {
-    "node": ">=22"
+    "node": "^22.12.0 || ^24.0.0"
   }
 }
